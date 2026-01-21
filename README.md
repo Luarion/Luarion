@@ -18,4 +18,13 @@ I'm Raúl Gamallo García - fullstack developer, currently finishing D.A.W.
 [![Devops](https://skillicons.dev/icons?i=git,bun)](https://skillicons.dev)
 
 ## 📩 Contacts
-- Email: raulgamallo@gmail.com
+- 📧: raulgamallo@gmail.com
+- 💼: https://www.linkedin.com/in/ra%C3%BAl-gamallo-garc%C3%ADa-bb0ab81bb/
+
+---
+[![PDF](https://img.shields.io/badge/CV-PDF-red?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white)](./cv/spanish.pdf)
+<footer>
+    <p align="center">
+        <b>Raúl Gamallo García</b> | © 2026
+    </p>
+</footer>
