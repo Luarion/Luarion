@@ -15,7 +15,7 @@ I'm Raúl Gamallo García - fullstack developer, currently finishing D.A.W.
 [![Servers](https://skillicons.dev/icons?i=k8s,terraform,prometheus,grafana,redhat,debian,nix,cloudflare)](https://skillicons.dev)
 
 ### Other
-[![Devops](https://skillicons.dev/icons?i=git,bun)](https://skillicons.dev)
+[![Devops](https://skillicons.dev/icons?i=git,bun,arduino)](https://skillicons.dev)
 
 ## 📩 Contacts
 - 📧: raulgamallo@gmail.com
